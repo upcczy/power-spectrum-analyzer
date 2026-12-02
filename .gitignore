@@ -1,0 +1,26 @@
+# Local environments and caches
+.venv/
+.testenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+
+# Build and distribution outputs
+build/
+dist/
+PowerSpectrumAnalyzer.spec
+*.log
+*.zip
+
+# Local QA outputs and screenshots
+test_outputs/
+qa_outputs/
+.checks/
+ui_*.png
+
+# Experimental input files and local measurement exports
+*.mrc
+*.mrcs
+*.cs
